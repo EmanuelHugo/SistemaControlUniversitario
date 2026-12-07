@@ -1,0 +1,5 @@
+bin/
+reportes_generados/*.pdf
+*.class
+.DS_Store
+Thumbs.db
